@@ -12,3 +12,7 @@ O Windows pode avisar que o editor é desconhecido, porque o programa não tem u
 Depois de instalado, o Fluxo procura versões novas aqui e se atualiza sozinho. Dá pra desligar em Configurações > Atualização.
 
 Este repositório guarda só os programas prontos, sem o código.
+
+## Licença
+
+Grátis pra usar, com todos os direitos reservados: veja a [licença](LICENCA.txt). O que você faz no Fluxo é seu. As bibliotecas usadas e as licenças delas estão em Configurações > Licenças.
