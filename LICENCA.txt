@@ -1,0 +1,25 @@
+LICENÇA DO FLUXO
+
+Copyright (c) 2026 o autor do Fluxo (github.com/aragaojonnas-png). Todos os direitos reservados.
+
+O Fluxo é grátis. Baixando ou usando, você aceita o que está escrito aqui.
+
+VOCÊ PODE
+- Usar de graça, em quantos computadores quiser, em casa, na escola ou no trabalho.
+- Passar o instalador adiante, de graça e sem mudar nada nele.
+- Fazer o que quiser com o que criar no Fluxo. Seus projetos, notas e arquivos são seus.
+
+VOCÊ NÃO PODE, SEM AUTORIZAÇÃO DO AUTOR
+- Vender o Fluxo, ou cobrar por ele.
+- Publicar o Fluxo como se fosse seu, ou tirar dele os avisos de autoria.
+- Distribuir uma versão modificada.
+
+SEM GARANTIA
+O Fluxo é entregue como está, sem garantia de nenhum tipo. Até onde a lei permite, o autor não responde por perda de dados
+ou outro prejuízo do uso. Guarde cópias do que for importante.
+
+O QUE É DE OUTRAS PESSOAS
+O Fluxo usa bibliotecas e letras feitas por outras pessoas. Cada uma tem a licença dela, no arquivo licencas.txt, e nada
+aqui tira os direitos que elas dão.
+
+Claude é marca da Anthropic. O Fluxo conversa com o Claude Code, mas não é feito nem apoiado pela Anthropic.
